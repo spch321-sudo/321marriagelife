@@ -1533,7 +1533,7 @@ toast(t().saveIOS, 5000);
 _a.label = 1;
 case 1:
 _a.trys.push([1, 3, , 4]);
-return [4, navigator.share({ files: [f], title: t().app })];
+return [4, navigator.share({ files: [f] })];
 case 2:
 _a.sent();
 return [2];
@@ -1569,7 +1569,7 @@ if (!(navigator.canShare && navigator.canShare({ files: [f] }))) return [3, 4];
 _a.label = 1;
 case 1:
 _a.trys.push([1, 3, , 4]);
-return [4, navigator.share({ files: [f], title: t().app })];
+return [4, navigator.share({ files: [f] })];
 case 2:
 _a.sent();
 return [2];
@@ -2200,7 +2200,7 @@ toast(t().saveIOS, 5000);
 _a.label = 1;
 case 1:
 _a.trys.push([1, 3, , 4]);
-return [4, navigator.share({ files: [f], title: t().app })];
+return [4, navigator.share({ files: [f] })];
 case 2:
 _a.sent();
 return [2];
@@ -2729,7 +2729,7 @@ toast(t().saveIOS, 5000);
 _a.label = 3;
 case 3:
 _a.trys.push([3, 5, , 6]);
-return [4, navigator.share({ files: [f], title: t().app })];
+return [4, navigator.share({ files: [f] })];
 case 4:
 _a.sent();
 return [2];
@@ -2769,7 +2769,7 @@ if (!(navigator.canShare && navigator.canShare({ files: [f] }))) return [3, 6];
 _a.label = 3;
 case 3:
 _a.trys.push([3, 5, , 6]);
-return [4, navigator.share({ files: [f], title: t().app })];
+return [4, navigator.share({ files: [f] })];
 case 4:
 _a.sent();
 return [2];
